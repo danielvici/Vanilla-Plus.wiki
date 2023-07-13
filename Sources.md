@@ -1,4 +1,4 @@
-# Mods:
+# Mods
  
 - [AppleSkin](https://modrinth.com/mod/appleskin) 
 - [Architectury API](https://modrinth.com/mod/architectury-api)
@@ -27,3 +27,8 @@
 # Shaderpacks
 
 - [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined)
+
+# Other
+
+- [Modrinth](https://modrinth.com/)
+- [Texture Packs](https://texture-packs.com/)
