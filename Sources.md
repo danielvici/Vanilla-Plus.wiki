@@ -20,7 +20,7 @@
 
 # Ressourcepacks
 
-- [Bare Bones Texture Pack](https://texture-packs.com/resourcepack/bare-bones/)
+- [Faithful 64x](https://modrinth.com/resourcepack/faithful-64x)
 - [Default Dark Mode](https://modrinth.com/resourcepack/default-dark-mode)
 - [No Pumpkin Blur](https://modrinth.com/resourcepack/no-pumpkin-blur)
 
@@ -31,4 +31,3 @@
 # Other
 
 - [Modrinth](https://modrinth.com/)
-- [Texture Packs](https://texture-packs.com/)
