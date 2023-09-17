@@ -1,7 +1,9 @@
 # Mods
  
+- [3D Skin Layer](https://modrinth.com/mod/3dskinlayers)
 - [AppleSkin](https://modrinth.com/mod/appleskin) 
 - [Architectury API](https://modrinth.com/mod/architectury-api)
+- [Chat Heads](https://modrinth.com/mod/chat-heads)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
 - [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair)
 - [FabricAPI](https://modrinth.com/mod/fabric-api)
@@ -12,6 +14,7 @@
 - [Lithium](https://modrinth.com/mod/lithium)
 - [Mod Menu](https://modrinth.com/mod/modmenu)
 - [Roughly Enough Items (REI)](https://modrinth.com/mod/rei)
+- [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) 
 - [Sodium](https://modrinth.com/mod/sodium)
 - [Xaero's Minimap (Fair-Play)](https://modrinth.com/mod/xaeros-minimap-fair)
 - [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map)
