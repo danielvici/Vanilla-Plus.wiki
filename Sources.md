@@ -6,6 +6,7 @@
 - [Chat Heads](https://modrinth.com/mod/chat-heads)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
 - [Dynamic Crosshair](https://modrinth.com/mod/dynamiccrosshair)
+- [ESSENTIAL Mod](https://modrinth.com/mod/essential)
 - [FabricAPI](https://modrinth.com/mod/fabric-api)
 - [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)
 - [Freelook](https://modrinth.com/mod/freelook)
